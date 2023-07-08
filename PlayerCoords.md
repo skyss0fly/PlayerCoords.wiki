@@ -15,8 +15,8 @@ Z: "&c"
 You can see a list of all colour values right down here:
 
 
-Code | Name | Foreground color | Background color | Equivalent ANSI escape code | Version
--- | -- | -- | -- | -- | --
+Code | Name | 
+-- | -- |
 
 > §0 | black 
 > §1 | dark_blue 
